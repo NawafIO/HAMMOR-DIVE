@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="384" viewBox="0 0 840 384" font-family="Arial,sans-serif">
+<title>HAMMOR Dive • Android setup flow</title>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101f38"/><stop offset="1" stop-color="#080d19"/></linearGradient></defs>
+<rect width="840" height="384" rx="26" fill="url(#bg)"/>
+<text x="34" y="48" fill="#65ead3" font-size="22" font-weight="bold" letter-spacing="3">HAMMOR DIVE</text>
+<text x="806" y="48" text-anchor="end" fill="#adc0dc" font-size="20">ANDROID   /   0.4.3</text>
+<path d="M150 182H690" stroke="#65ead3" stroke-width="3" stroke-dasharray="5 5"/>
+<g transform="translate(30 77)" text-anchor="middle">
+<rect width="240" height="230" rx="20" fill="#14263e" stroke="#365171" stroke-width="2"/>
+<rect x="2" y="2" width="236" height="226" rx="18" fill="none" stroke="#62f4d4" stroke-width="3" opacity="0"><animate attributeName="opacity" values="1;0;0;1" calcMode="discrete" keyTimes="0;0.333;0.666;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="30" y="34" fill="#9db6d8" font-size="18">01</text>
+<circle cx="120" cy="77" r="46" fill="#103c46"/>
+<path transform="translate(120 77)" d="M0 -23V10M-12 -2L0 10L12 -2M-22 10V21H22V10" fill="none" stroke="#65ead3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<text x="120" y="166" fill="white" font-size="27" font-weight="bold">التحميل</text>
+<text x="120" y="202" fill="#b9cce6" font-size="21">Releases / APK</text></g><g transform="translate(300 77)" text-anchor="middle">
+<rect width="240" height="230" rx="20" fill="#14263e" stroke="#365171" stroke-width="2"/>
+<rect x="2" y="2" width="236" height="226" rx="18" fill="none" stroke="#62f4d4" stroke-width="3" opacity="0"><animate attributeName="opacity" values="0;1;0;0" calcMode="discrete" keyTimes="0;0.333;0.666;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="30" y="34" fill="#9db6d8" font-size="18">02</text>
+<circle cx="120" cy="77" r="46" fill="#103c46"/>
+<path transform="translate(120 77)" d="M0 -25L22 -16V-3Q22 15 0 26Q-22 15 -22 -3V-16ZM-10 0L-3 7L11 -8" fill="none" stroke="#65ead3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<text x="120" y="166" fill="white" font-size="27" font-weight="bold">فحص التطبيق</text>
+<text x="120" y="202" fill="#b9cce6" font-size="21">Play Protect</text></g><g transform="translate(570 77)" text-anchor="middle">
+<rect width="240" height="230" rx="20" fill="#14263e" stroke="#365171" stroke-width="2"/>
+<rect x="2" y="2" width="236" height="226" rx="18" fill="none" stroke="#62f4d4" stroke-width="3" opacity="0"><animate attributeName="opacity" values="0;0;1;0" calcMode="discrete" keyTimes="0;0.333;0.666;1" dur="9s" repeatCount="indefinite"/></rect>
+<text x="30" y="34" fill="#9db6d8" font-size="18">03</text>
+<circle cx="120" cy="77" r="46" fill="#103c46"/>
+<path transform="translate(120 77)" d="M-9 -15A9 9 0 0 1 9 -15V2A9 9 0 0 1 -9 2ZM-18 0A18 18 0 0 0 18 0M0 18V26M-8 26H8" fill="none" stroke="#65ead3" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+<text x="120" y="166" fill="white" font-size="27" font-weight="bold">أذونات الجلسة</text>
+<text x="120" y="202" fill="#b9cce6" font-size="21">Full Access</text></g>
+<text x="420" y="354" text-anchor="middle" fill="#ffcf94" font-size="23">إذا حُظر التثبيت، توقّف وراجع التحذير</text></svg>
