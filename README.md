@@ -6,7 +6,11 @@
 
 **Android 13+ · ARM64 · v0.4.3**　[صفحة الإصدارات](https://github.com/NawafIO/HAMMOR-DIVE/releases) · [English](#english)
 
-[![خطوات إعداد هامور دايف](docs/android-flow.svg)](docs/android-flow.svg)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4"><img src="docs/hammor.webp" width="270" alt="مقدمة هامور دايف المتحركة"></a>
+  <br>
+  <a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4">▶ شاهد المقطع بالصوت · Play with sound · 0:10</a>
+</p>
 
 ## كيف تبدأ؟
 
