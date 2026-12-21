@@ -1,57 +1,50 @@
-# HAMMOR Dive | هامور دايف
+# HAMMOR Dive · هامور دايف
 
-Experimental Android voice assistant. Current build: v0.4.3.
+**تحكّم بجوالك بصوتك.** شارك شاشتك مع المساعد، واسأله عن اللي تشوفه أو اطلب منه ينفّذ خطوة داخل تطبيق تختاره. جرّب تقول «افتح الآلة الحاسبة واحسب لي ١٥٪ من ٢٤٠».
 
-مساعد صوتي تجريبي لأندرويد.
+هامور دايف نسخة تجريبية بواجهة عربية لأندرويد، مبنية على مشروع [Joyride مفتوح المصدر](https://github.com/fundotinc/joyride). تحتاج حساب ChatGPT تتوفر له خدمة Skydive.
 
-**ملف APK لم يُنشر بعد** · APK pending · [الإصدارات / Releases](https://github.com/NawafIO/HAMMOR-DIVE/releases)
+**Android 13+ · ARM64 · v0.4.3**　[صفحة الإصدارات](https://github.com/NawafIO/HAMMOR-DIVE/releases) · [English](#english)
 
-[![مخطط متحرك يوضح التحميل والفحص ومراجعة الأذونات](docs/android-flow.svg)](docs/android-flow.svg)
+[![خطوات إعداد هامور دايف](docs/android-flow.svg)](docs/android-flow.svg)
 
-رسم توضيحي للمراحل. اضغط على عنوان الخطوة لفتح التفاصيل.  
-Illustrated guide. Tap each step to expand it.
+## كيف تبدأ؟
 
-<details open>
-<summary><b>01 · تحميل التطبيق وتثبيته | Download and install</b></summary>
+ملف APK لم يُنشر بعد. عند توفره، افتح **Releases** ثم **Assets**، ونزّل ملف **APK**. افتحه من **ملفاتي ← التنزيلات** واضغط **تثبيت**.
 
-بعد نشر الإصدار، افتح **Releases** ثم **Assets** واختر ملف **APK**. إذا ما وجدت الملف، انتظر نشره. ملفات **Source code** لا تثبّت التطبيق.
+1. **سجّل دخولك.** افتح هامور واضغط على الغلاف أو اسحبه. اختر الدخول بحساب ChatGPT، وأكمل تسجيل الدخول في المتصفح ثم ارجع لهامور.
+2. **فعّل التحكم.** افتح **⋯ ← Full Access ← تفعيل التحكم بالتطبيقات**. خدمة **HAMMOR Controls** تتيح للمساعد قراءة محتوى الشاشة والضغط والكتابة نيابة عنك.
+3. **اختر التطبيقات.** من **Full Access ← التطبيقات الإضافية** حدّد التطبيقات اللي تبي المساعد يتعامل معها.
+4. **ابدأ الجلسة.** اضغط **ابدأ** واختر **Android**. اسمح بالميكروفون ووافق على مشاركة الشاشة للجلسة. انتظر حتى تظهر الشاشة الرئيسية، ثم أعطِ أمرًا صوتيًا.
 
-إذا طلب أندرويد إذن التثبيت من هذا المصدر، راجع اسم المتصفح أو مدير الملفات الذي فتحت منه الملف. امنح الإذن فقط إذا وثقت بالمصدر، ثم ألغِه بعد التثبيت من إعدادات **تثبيت تطبيقات غير معروفة**.
+<details>
+<summary><b>وين ألقى HAMMOR Controls على سامسونج؟</b></summary>
 
-Once published, select the APK under **Releases → Assets**. If Android requests permission to install from this source, check which browser or file manager is requesting it. Allow only a trusted source and revoke that permission after installation.
+افتح **الإعدادات ← إمكانية الوصول ← التطبيقات المثبتة ← HAMMOR Controls**. فعّل المفتاح أعلى الصفحة، ثم ارجع لهامور.
 
 </details>
 
 <details>
-<summary><b>02 · ماذا ظهر لك؟ | Play Protect</b></summary>
+<summary><b>كيف أبدأ من إعدادات الجوال؟</b></summary>
 
-| الرسالة | الإجراء | Action |
-| --- | --- | --- |
-| طلب فحص التطبيق | وافق على الفحص وانتظر النتيجة | Accept the scan and wait for the result. |
-| حظر التثبيت أو تحذير من ضرر | توقّف وسجّل نص التحذير ورقم الإصدار دون بيانات شخصية | Stop. Record the warning and version without personal data. |
-
-إذن التثبيت من مصدر خارجي منفصل عن فحص **Play Protect**. أبقِ الحماية مفعّلة.  
-Keep Play Protect on. The installation permission is separate from the security scan.
-
-[دليل Google للتثبيت](https://support.google.com/android/answer/9457058?hl=ar) · [Google Play Protect](https://support.google.com/android/answer/2812853)
+من قائمة **⋯** اختر **ابدأ في إعدادات الجوال**. جرّب تقول «وين ألقى إعدادات حجم الخط؟». إذا طلب أندرويد موافقتك على إذن، أكملها بنفسك.
 
 </details>
 
-<details>
-<summary><b>03 · بدء الجلسة وإيقافها | Start and stop</b></summary>
+أثناء الجلسة يرسل هامور صورة الشاشة وصوت الميكروفون إلى OpenAI. لإنهاء المشاركة، ارجع لهامور وأوقف الجلسة. تقدر تفعّل **إشعار الإيقاف** من **Full Access**.
 
-1. افتح **Full Access** وراجع سبب كل إذن. اسمح بالميكروفون عند استخدام الصوت فقط.
-2. أغلق المحتوى الحساس قبل الموافقة على مشاركة الشاشة. جرّب أمرًا بسيطًا مثل «وش ظاهر على الشاشة؟».
-3. أوقف الجلسة وتأكد من انتهاء مشاركة الشاشة من إشعارات أندرويد.
+## English
 
-Review permissions in **Full Access**. Allow the microphone only for voice input. Close private content before sharing your screen. Try asking “What’s on screen?” End the session and check that screen sharing has stopped.
+HAMMOR Dive is an experimental Arabic-language Android voice assistant based on [Joyride](https://github.com/fundotinc/joyride). Ask about what’s on screen or use voice commands to operate selected apps. You need Android 13 or later, an ARM64 phone and a ChatGPT account with Skydive access.
 
-</details>
+The APK is pending publication. Once available, open [Releases](https://github.com/NawafIO/HAMMOR-DIVE/releases), select the APK under **Assets** and install it from Downloads.
 
-## Privacy | الخصوصية
+1. Tap or swipe the cover, sign in with ChatGPT in your browser and return to HAMMOR.
+2. Open **⋯ → Full Access**. Enable **HAMMOR Controls** to let the assistant read, tap and type on screen. On Samsung, look under **Settings → Accessibility → Installed apps**.
+3. Choose additional apps under **التطبيقات الإضافية**. Tap **ابدأ** (Start), select **Android**, allow microphone access and confirm screen sharing for this session.
+4. Once the home screen appears, try “Open the calculator.” Screen images and microphone audio go to OpenAI during the session. Return to HAMMOR and stop the session to end sharing.
 
-Screen and audio may be sent to a cloud service. Avoid sensitive information. Live device compatibility is not yet verified. Keep Play Protect enabled.
+---
 
-قد تُرسل الشاشة والصوت إلى خدمة سحابية. تجنب المعلومات الحساسة. لم يُتحقق بعد من التوافق الفعلي على الجهاز. أبقِ Play Protect مفعلاً.
-
-Based on [Joyride](https://github.com/fundotinc/joyride). Third-party license obligations apply. Independent project, not affiliated with OpenAI.
+[Joyride](https://github.com/fundotinc/joyride) · [MIT License](https://github.com/fundotinc/joyride/blob/main/LICENSE) · © 2026 Thomas Dimson and contributors  
+مشروع مستقل غير تابع لـ OpenAI · Independent project, unaffiliated with OpenAI.
