@@ -9,9 +9,9 @@
 Android 13+ · ARM64 · v0.4.3
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4"><img src="docs/hammor.webp" width="270" alt="مقدمة هامور دايف المتحركة"></a>
+  <a href="https://gethammor.com/#trailer"><img src="https://gethammor.com/dive-en.webp" width="270" alt="HAMMOR Dive · English trailer"></a>
   <br>
-  <a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4">▶ شاهد المقطع بالصوت · Play with sound · 0:10</a>
+  <a href="https://gethammor.com/#trailer">▶ شاهد الإعلان بالإنجليزية · Watch with sound · 0:25</a>
 </p>
 
 ## كيف تبدأ؟
