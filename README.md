@@ -1,6 +1,6 @@
 # HAMMOR Dive · هامور دايف
 
-**تحكّم بجوالك بصوتك.** شارك شاشتك مع المساعد، واسأله عن اللي تشوفه أو اطلب منه ينفّذ خطوة داخل تطبيق تختاره. جرّب تقول «افتح الآلة الحاسبة واحسب لي ١٥٪ من ٢٤٠».
+**تحكّم بجهازك بصوتك.** يتيح لك هامور دايف فتح التطبيقات، والتنقّل بين الشاشات، وكتابة النصوص، وتنفيذ المهام ضمن الصلاحيات التي تمنحها له.
 
 هامور دايف نسخة تجريبية بواجهة عربية لأندرويد، مبنية على مشروع [Joyride مفتوح المصدر](https://github.com/fundotinc/joyride). تحتاج حساب ChatGPT تتوفر له خدمة Skydive.
 
@@ -48,7 +48,7 @@ HAMMOR Dive is an experimental Arabic-language Android voice assistant based on 
 1. Tap or swipe the cover, sign in with ChatGPT in your browser and return to HAMMOR.
 2. Open **⋯ → Full Access**. Enable **HAMMOR Controls** to let the assistant read, tap and type on screen. On Samsung, look under **Settings → Accessibility → Installed apps**.
 3. Choose additional apps under **التطبيقات الإضافية**. Tap **ابدأ** (Start), select **Android**, allow microphone access and confirm screen sharing for this session.
-4. Once the home screen appears, try “Open the calculator.” Screen images and microphone audio go to OpenAI during the session. Return to HAMMOR and stop the session to end sharing.
+4. Once the home screen appears, give a voice command to interact with an app you’ve allowed. Screen images and microphone audio go to OpenAI during the session. Return to HAMMOR and stop the session to end sharing.
 
 ---
 
