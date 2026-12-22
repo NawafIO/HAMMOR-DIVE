@@ -4,7 +4,9 @@
 
 هامور دايف نسخة تجريبية بواجهة عربية لأندرويد، مبنية على مشروع [Joyride مفتوح المصدر](https://github.com/fundotinc/joyride). تحتاج حساب ChatGPT تتوفر له خدمة Skydive.
 
-**Android 13+ · ARM64 · v0.4.3**　[صفحة الإصدارات](https://github.com/NawafIO/HAMMOR-DIVE/releases) · [English](#english)
+**[تحميل APK · 18.5 MB](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.3/HAMMOR-0.4.3-arm64.apk)** · [الموقع الرسمي](https://gethammor.com/#dive) · [الإصدارات](https://github.com/NawafIO/HAMMOR-DIVE/releases) · [English](#english)
+
+Android 13+ · ARM64 · v0.4.3
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4"><img src="docs/hammor.webp" width="270" alt="مقدمة هامور دايف المتحركة"></a>
@@ -14,7 +16,7 @@
 
 ## كيف تبدأ؟
 
-ملف APK لم يُنشر بعد. عند توفره، افتح **Releases** ثم **Assets**، ونزّل ملف **APK**. افتحه من **ملفاتي ← التنزيلات** واضغط **تثبيت**.
+[حمّل ملف التثبيت](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.3/HAMMOR-0.4.3-arm64.apk)، ثم افتحه من **ملفاتي ← التنزيلات** واضغط **تثبيت** أو **تحديث**.
 
 1. **سجّل دخولك.** افتح هامور واضغط على الغلاف أو اسحبه. اختر الدخول بحساب ChatGPT، وأكمل تسجيل الدخول في المتصفح ثم ارجع لهامور.
 2. **فعّل التحكم.** افتح **⋯ ← Full Access ← تفعيل التحكم بالتطبيقات**. خدمة **HAMMOR Controls** تتيح للمساعد قراءة محتوى الشاشة والضغط والكتابة نيابة عنك.
@@ -41,7 +43,7 @@
 
 HAMMOR Dive is an experimental Arabic-language Android voice assistant based on [Joyride](https://github.com/fundotinc/joyride). Ask about what’s on screen or use voice commands to operate selected apps. You need Android 13 or later, an ARM64 phone and a ChatGPT account with Skydive access.
 
-The APK is pending publication. Once available, open [Releases](https://github.com/NawafIO/HAMMOR-DIVE/releases), select the APK under **Assets** and install it from Downloads.
+[Download the APK](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.3/HAMMOR-0.4.3-arm64.apk) or visit the [official website](https://gethammor.com/#dive). Open the file from Downloads and tap **Install** or **Update**.
 
 1. Tap or swipe the cover, sign in with ChatGPT in your browser and return to HAMMOR.
 2. Open **⋯ → Full Access**. Enable **HAMMOR Controls** to let the assistant read, tap and type on screen. On Samsung, look under **Settings → Accessibility → Installed apps**.
