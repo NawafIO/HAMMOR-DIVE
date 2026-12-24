@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="18 18 72 72" role="img" aria-label="HAMMOR">
+  <rect x="18" y="18" width="72" height="72" rx="17" fill="#07141E"/>
+  <g transform="translate(10.8 9.2) scale(.8)" fill="none" stroke="#46C8D2" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke-width="5.6" d="M24,49C33,33 45,28.5 54,28.5S75,33 84,49C75,65 63,69.5 54,69.5S33,65 24,49Z"/>
+    <circle cx="54" cy="49" r="9.4" fill="#FFF" stroke="none"/>
+    <path stroke-width="5" d="M36,80C42,74.5 48,74.5 54,80S66,85.5 72,80"/>
+  </g>
+</svg>
