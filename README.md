@@ -14,9 +14,9 @@
 
 [التحميل · Download](#download) &nbsp;•&nbsp; [العربية](#arabic) &nbsp;•&nbsp; [English](#english) &nbsp;•&nbsp; [الموقع الرسمي · Website](https://gethammor.com/#dive)
 
-<a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4"><img src="docs/hammor-promo.jpg" width="270" alt="HAMMOR Dive Waterglass trailer"></a>
+<a href="https://gethammor.com/dive-promo.mp4"><img src="docs/hammor-promo.jpg" width="270" alt="HAMMOR Dive Waterglass trailer"></a>
 
-<a href="https://raw.githubusercontent.com/NawafIO/HAMMOR-DIVE/main/docs/hammor.mp4">▶ شاهد إعلان هامور · Watch the HAMMOR trailer · 0:34</a>
+<a href="https://gethammor.com/dive-promo.mp4">▶ شاهد إعلان هامور · Watch the HAMMOR trailer · 0:34</a> · <a href="docs/hammor.mp4">GitHub MP4</a>
 
 </div>
 
