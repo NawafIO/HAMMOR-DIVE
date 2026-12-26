@@ -8,7 +8,7 @@
 
 [![Release](https://img.shields.io/github/v/release/NawafIO/HAMMOR-DIVE?style=flat-square&label=release&labelColor=07141E&color=46C8D2)](https://github.com/NawafIO/HAMMOR-DIVE/releases/latest)
 [![Platform](https://img.shields.io/badge/Android%2013%2B-ARM64-46C8D2?style=flat-square&labelColor=07141E)](#requirements)
-[![APK size](https://img.shields.io/badge/APK-17.5%20MB-46C8D2?style=flat-square&labelColor=07141E)](#download)
+[![APK size](https://img.shields.io/badge/APK-18.6%20MB-46C8D2?style=flat-square&labelColor=07141E)](#download)
 [![Downloads](https://img.shields.io/github/downloads/NawafIO/HAMMOR-DIVE/total?style=flat-square&label=downloads&labelColor=07141E&color=46C8D2)](https://github.com/NawafIO/HAMMOR-DIVE/releases)
 [![Stars](https://img.shields.io/github/stars/NawafIO/HAMMOR-DIVE?style=flat-square&label=stars&labelColor=07141E&color=46C8D2)](https://github.com/NawafIO/HAMMOR-DIVE/stargazers)
 
@@ -37,11 +37,11 @@
 
 <div align="center">
 
-[![تحميل APK · Download APK](https://img.shields.io/badge/تحميل%20APK%20·%20Download-HAMMOR%20v0.4.4-46C8D2?style=for-the-badge&logo=android&logoColor=white&labelColor=07141E)](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.4/HAMMOR-0.4.4-v11-arm64.apk)
+[![تحميل APK · Download APK](https://img.shields.io/badge/تحميل%20APK%20·%20Download-HAMMOR%20v0.4.6-46C8D2?style=for-the-badge&logo=android&logoColor=white&labelColor=07141E)](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.6/HAMMOR-0.4.6-v13-arm64.apk)
 
-[HAMMOR-0.4.4-v11-arm64.apk](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.4/HAMMOR-0.4.4-v11-arm64.apk) · 17.5 MB · Android 13+ · ARM64
+[HAMMOR-0.4.6-v13-arm64.apk](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.6/HAMMOR-0.4.6-v13-arm64.apk) · 18.6 MB · Android 13+ · ARM64
 <br>
-[SHA256SUMS.txt](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.4/SHA256SUMS.txt) · [صفحة الإصدار · Release notes](https://github.com/NawafIO/HAMMOR-DIVE/releases/tag/v0.4.4)
+[SHA256SUMS.txt](https://github.com/NawafIO/HAMMOR-DIVE/releases/download/v0.4.6/SHA256SUMS.txt) · [صفحة الإصدار · Release notes](https://github.com/NawafIO/HAMMOR-DIVE/releases/tag/v0.4.6)
 
 </div>
 
@@ -51,8 +51,8 @@
 | | |
 |---|---|
 | Package | `com.gethammor.mobile` |
-| Version | `0.4.4` (versionCode 11) |
-| APK SHA-256 | `36f2574f085ee9e29093721fe9222174b9ac86638fb2c316ea8252a2af5b9573` |
+| Version | `0.4.6` (versionCode 13) |
+| APK SHA-256 | `737c0fb08084301192827c5ec3a389f2fe2d76f0a67c8ad7fd6e07d183062e45` |
 | Certificate SHA-256 | `1a7d76566a78a14679ccac1dabb6981c03481d03eaa92b977312e014f38c56e6` |
 
 </details>
@@ -80,7 +80,7 @@
 
 - جوال بنظام أندرويد 13 أو أحدث ومعالج ARM64.
 - اتصال بالإنترنت ومتصفح لتسجيل الدخول.
-- حساب ChatGPT تتوفر له خدمة Skydive. راجع [صفحة OpenAI](https://openai.com/index/meet-skydive/) لمعرفة الاشتراكات والمناطق المتاحة.
+- مفتاح API للمزود المختار أو حساب ChatGPT تتوفر له خدمة Skydive. راجع [صفحة OpenAI](https://openai.com/index/meet-skydive/) لمعرفة الاشتراكات والمناطق المتاحة.
 
 > **التطبيق تجريبي، وتوافق الخدمة غير مضمون.** أندرويد ليس ضمن المنصات التي تذكرها OpenAI لخدمة Skydive، وقد ترفض الخدمة حسابك أو جهازك أو تتوقف في أي وقت.
 
@@ -92,7 +92,7 @@
 
 ### التشغيل
 
-1. **سجّل دخولك.** افتح الغلاف، واختر الدخول بحساب ChatGPT، وأكمل الخطوات في المتصفح ثم ارجع إلى هامور.
+1. **سجّل دخولك.** أدخل مفتاح مزودك أو افتح الغلاف، واختر الدخول بحساب ChatGPT، وأكمل الخطوات في المتصفح ثم ارجع إلى هامور.
 2. **فعّل التحكم.** اضغط **تفعيل التحكم بالتطبيقات**، ثم فعّل خدمة **تحكم هامور** من إمكانية الوصول.
 3. **اختر التطبيقات.** حدّد ما تسمح به من **⋯ ← الوصول الكامل ← التطبيقات الإضافية**.
 4. **ابدأ الجلسة.** اضغط **ابدأ**، واختر وضع **Android**، واسمح بالميكروفون، ووافق على مشاركة الشاشة. ابقَ في التطبيق حتى تظهر الشاشة الرئيسية، ثم أعطِ أمرك.
@@ -115,7 +115,7 @@
 
 ### الخصوصية
 
-- أثناء الجلسة تُرسل صور الشاشة وصوت الميكروفون إلى OpenAI، وقد تظهر فيها الإشعارات. أغلق المحتوى الحساس قبل أن تبدأ.
+- أثناء الجلسة تُرسل صور الشاشة وصوت الميكروفون إلى مزود الخدمة المختار، وقد تظهر فيها الإشعارات. أغلق المحتوى الحساس قبل أن تبدأ.
 - كتم الميكروفون لا يوقف مشاركة الشاشة ولا التحكم. لإنهائهما اضغط **إيقاف**. تنتهي الجلسة أيضًا عند إطفاء الشاشة أو بعد عشر دقائق.
 - يحاول هامور استبعاد تطبيقات البنوك والمحافظ وكلمات المرور، لكن هذا الاستبعاد ليس حماية مضمونة. راقب ما ينفذه.
 - تُحفظ بيانات تسجيل الدخول مشفّرة على جوالك.
@@ -145,7 +145,7 @@ HAMMOR Dive is an experimental voice assistant for Android. It understands what 
 
 - An ARM64 phone running Android 13 or newer.
 - An internet connection and a browser for sign-in.
-- A ChatGPT account with access to Skydive. See [OpenAI's page](https://openai.com/index/meet-skydive/) for current plans and regions.
+- An API key for the selected provider or a ChatGPT account with access to Skydive. See [OpenAI's page](https://openai.com/index/meet-skydive/) for current plans and regions.
 
 > **This app is experimental, and service compatibility is not guaranteed.** OpenAI does not list Android as a Skydive platform. The service may refuse your account or device, or stop working at any time.
 
@@ -157,7 +157,7 @@ HAMMOR Dive is an experimental voice assistant for Android. It understands what 
 
 ### Get started
 
-1. **Sign in.** Open the wrapper, choose Sign in with ChatGPT, finish in your browser and return to HAMMOR.
+1. **Sign in.** Enter your provider key or open the wrapper, choose Sign in with ChatGPT, finish in your browser and return to HAMMOR.
 2. **Turn on control.** Tap **Turn on app control**, then enable **HAMMOR Controls** in Accessibility. On Samsung it is under **Settings → Accessibility → Installed apps**.
 3. **Choose apps.** Select what you allow under **⋯ → Full Access → Additional apps**.
 4. **Start a session.** Tap **Start**, choose **Android**, allow the microphone and approve screen sharing. Stay in the app until the Home screen appears, then give your command.
@@ -173,7 +173,7 @@ HAMMOR Dive is an experimental voice assistant for Android. It understands what 
 
 ### Privacy
 
-- During a session, screen images and microphone audio are sent to OpenAI, and notifications may appear in them. Close sensitive content before you start.
+- During a session, screen images and microphone audio are sent to the selected provider, and notifications may appear in them. Close sensitive content before you start.
 - Muting the microphone does not stop screen sharing or control. Tap **Stop** to end both. A session also ends when the screen turns off or after ten minutes.
 - HAMMOR tries to exclude banking, wallet and password apps, but this is not guaranteed protection. Watch what it does.
 - Your sign-in is stored encrypted on your phone.
@@ -183,6 +183,12 @@ HAMMOR Dive is an experimental voice assistant for Android. It understands what 
 <a name="changelog"></a>
 
 ## سجل التحديثات · Changelog
+
+### v0.4.6
+
+اختر محركك من القائمة. أضفنا Gemini Live وOpenRouter وOpenAI API وخيار خادم متوافق. قد تترتب رسوم حسب المزود.
+
+Choose your engine from the menu. New options include Gemini Live, OpenRouter, OpenAI API and a custom endpoint. Provider fees may apply.
 
 ### v0.4.4 — Waterglass Edition
 
