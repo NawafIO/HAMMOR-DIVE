@@ -1,0 +1,25 @@
+name: Publish HAMMOR 0.4.6
+on:
+  push:
+    branches: [release/hammor-0.4.6]
+    paths: ['dist/v13/*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify signed APK and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          cat dist/v13/part-* > HAMMOR-0.4.6-v13-arm64.apk
+          echo '737c0fb08084301192827c5ec3a389f2fe2d76f0a67c8ad7fd6e07d183062e45  HAMMOR-0.4.6-v13-arm64.apk' > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          gh release create v0.4.6 HAMMOR-0.4.6-v13-arm64.apk SHA256SUMS.txt --target main --title 'HAMMOR v0.4.6' --latest --notes 'هامور لأندرويد يدعم الآن اختيار Gemini Live وOpenRouter وOpenAI API وخادم متوافق، إلى جانب ChatGPT. قد تُحتسب رسوم حسب المزود. لم تُختبر جميع الاتصالات على جهاز فعلي.
+
+          HAMMOR for Android now includes Gemini Live, OpenRouter, OpenAI API and a custom endpoint alongside ChatGPT. Provider fees may apply. Live device testing is incomplete.'
